@@ -1,0 +1,7 @@
+{
+  "name": "kitchen",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}
