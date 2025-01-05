@@ -47,6 +47,7 @@ export class LoginPage implements OnInit {
     this.authService.login(credentials).subscribe(
       async (response) => {
         this.authService.setAuthenticationStatus(true);
+        console.log("Device token "+deviceToken);
         localStorage.setItem('token', response.token);
         localStorage.setItem('userId', response.userId);
         this.authService.updateDeviceToken(deviceToken).subscribe(

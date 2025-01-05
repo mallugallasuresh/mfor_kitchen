@@ -41,8 +41,8 @@ export class AuthService {
   }
 
   logout(): void {
-    localStorage.removeItem('deviceToken');
     localStorage.removeItem('token');
+    localStorage.removeItem('userId');
     this.isAuthenticatedSubject.next(false);
     this.router.navigate(['/login']);
   }
