@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "91522831735",
+    "firebase_url": "https://easttaste-34014-default-rtdb.firebaseio.com",
+    "project_id": "easttaste-34014",
+    "storage_bucket": "easttaste-34014.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:91522831735:android:ecd68f5d76bb5c5aecbd72",
+        "android_client_info": {
+          "package_name": "com.easttaste.www"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxP9PDzPLzZyvBOSNOsT5RsWIbE0OLgyA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:91522831735:android:d15d3b190ef3f7acecbd72",
+        "android_client_info": {
+          "package_name": "com.kitchen.www"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxP9PDzPLzZyvBOSNOsT5RsWIbE0OLgyA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:91522831735:android:bb3bd6fcc38b1e68ecbd72",
+        "android_client_info": {
+          "package_name": "com.mforl.www"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxP9PDzPLzZyvBOSNOsT5RsWIbE0OLgyA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

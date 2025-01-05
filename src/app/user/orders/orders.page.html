@@ -1,0 +1,41 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-title>Pending Orders</ion-title>
+    <ion-buttons slot="primary">
+      <ion-button color="secondary" (click)="logout()">
+        <ion-icon slot="icon-only" name="log-out"></ion-icon>
+      </ion-button>
+    </ion-buttons>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <div *ngIf="ordersLoading" class="loading-container">
+    <ion-spinner name="crescent"></ion-spinner>
+    <p>Loading Orders...</p>
+  </div>
+  <ion-list>
+    <ion-item *ngFor="let order of orders">
+      <ion-card (click)="goToOrderDetails(order)" class="order-card">
+        <ion-card-header>
+          <ion-card-title>Order #{{ order.id }}</ion-card-title>
+          <ion-card-subtitle>{{ order.created_at | date:'d-M-Y hh:mm a' }}</ion-card-subtitle>
+        </ion-card-header>
+        <ion-card-content>
+          <p><strong>Mobile:</strong> {{ order.mobile }}</p>
+          <p><strong>Total Amount:</strong> ${{ order.order_total | number: '1.2-2' }}</p>
+          <p><strong>Payment Mode:</strong> {{ order.payment_mode }}</p>
+          <p><strong>Delivery Type:</strong> {{ order.order_type }}</p>
+          <ion-row *ngIf="order.status == 'pending'">
+            <ion-col>
+              <ion-button expand="full" color="success" (click)="acceptOrder($event,order.id)">Accept</ion-button>
+            </ion-col>
+            <ion-col>
+              <ion-button expand="full" color="danger" (click)="cancelOrder($event,order.id)">Cancel</ion-button>
+            </ion-col>
+          </ion-row>
+        </ion-card-content>
+      </ion-card>
+    </ion-item>
+  </ion-list>
+</ion-content>

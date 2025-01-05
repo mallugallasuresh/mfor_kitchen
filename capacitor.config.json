@@ -1,0 +1,30 @@
+{
+  "appId": "com.kitchen.www",
+  "appName": "kitchen",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "ios": {
+    "scheme": "kitchen"
+  },
+  "android": {
+    "scheme": "kitchen"
+  },
+  "plugins": {
+    "DeepLinks": {
+      "urls": [
+        {
+          "deepLink": "/order-details",
+          "scheme": "kitchen",
+          "host": "order-details"
+        }
+      ]
+    },
+    "SplashScreen": {
+      "launchShowDuration": 1500,
+      "launchAutoHide": true,
+      "backgroundColor": "#ffffff",
+      "androidScaleType": "CENTER_CROP",
+      "showSpinner": false
+    }
+  }
+}

@@ -1,0 +1,31 @@
+ion-card {
+  width: 100%;
+  margin-bottom: 16px;
+  border-radius: 10px;
+}
+
+ion-card-header {
+  background-color: #f4f4f4;
+  border-radius: 10px 10px 0 0;
+}
+
+ion-card-title {
+  font-size: 1.5em;
+}
+
+ion-row {
+  margin-top: 10px;
+}
+
+ion-button {
+  margin-top: 5px;
+  border-radius: 10px;
+}
+
+ion-button.success {
+  --background: #28a745;
+}
+
+ion-button.danger {
+  --background: #dc3545;
+}

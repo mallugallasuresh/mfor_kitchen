@@ -1,0 +1,48 @@
+<ion-header>
+  <ion-toolbar>
+    <ion-buttons slot="start">
+      <ion-back-button defaultHref="/orders"></ion-back-button>
+    </ion-buttons>
+    <ion-title>Order Details</ion-title>
+  </ion-toolbar>
+</ion-header>
+
+<ion-content>
+  <ion-card *ngIf="orderData">
+    <ion-card-header>
+      <ion-card-title>Order #{{ order.id }}</ion-card-title>
+      <ion-card-subtitle>Status: {{ order.status }}</ion-card-subtitle>
+    </ion-card-header>
+
+    <ion-card-content>
+      <ion-list>
+        <ion-item *ngFor="let item of orderData.orderItems">
+          <ion-label>
+            <h2>{{ item.product_name }}</h2>
+            <p>Quantity: {{ item.quantity }}</p>
+            <p>Price: {{ item.price | currency:"CAD" }}</p>
+          </ion-label>
+        </ion-item>
+      </ion-list>
+    </ion-card-content>
+
+    <ion-card-content>
+      <p><strong>Subtotal:</strong> {{ order.order_total | currency:"CAD" }}</p>
+      <p>
+        <strong>Service Fee:</strong> {{ order.service_fee | currency:"CAD" }}
+      </p>
+      <p>
+        <strong>Delivery Charges:</strong> {{ order.delivery_fee |
+        currency:"CAD" }}
+      </p>
+      <p><strong>Total:</strong> {{ order.grand_total | currency:"CAD" }}</p>
+    </ion-card-content>
+
+    <ion-footer *ngIf="order.status == 'pending'">
+      <ion-button color="success" expand="full" (click)="acceptOrder(order.id)"
+        >Accept</ion-button>
+      <ion-button color="danger" expand="full" (click)="cancelOrder(order.id)"
+        >Cancel</ion-button>
+    </ion-footer>
+  </ion-card>
+</ion-content>
